@@ -1,0 +1,142 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import "katex/dist/katex.min.css";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.study-grid-bg {
+  background-image: radial-gradient(rgba(100, 116, 139, 0.14) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.dark .study-grid-bg {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.1) 1px, transparent 1px);
+}
+
+/* Clean markdown prose styling for study solutions */
+.study-prose {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: inherit;
+  word-break: break-word;
+}
+
+.study-prose p {
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.study-prose p:first-child {
+  margin-top: 0;
+}
+
+.study-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.study-prose h1,
+.study-prose h2,
+.study-prose h3,
+.study-prose h4 {
+  font-weight: 600;
+  margin-top: 1.15rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.35;
+}
+
+.study-prose h2 {
+  font-size: 1.125rem;
+}
+
+.study-prose h3 {
+  font-size: 1rem;
+}
+
+.study-prose ul,
+.study-prose ol {
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+  padding-left: 1.35rem;
+}
+
+.study-prose ul {
+  list-style-type: disc;
+}
+
+.study-prose ol {
+  list-style-type: decimal;
+}
+
+.study-prose li {
+  margin-bottom: 0.35rem;
+}
+
+.study-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  padding: 0.125rem 0.35rem;
+  border-radius: 0.375rem;
+  background-color: rgba(148, 163, 184, 0.16);
+}
+
+.study-prose pre {
+  margin-top: 0.75rem;
+  margin-bottom: 0.85rem;
+  padding: 0.875rem 1rem;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.study-prose pre code {
+  background-color: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.study-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+}
+
+.study-prose th,
+.study-prose td {
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.study-prose th {
+  font-weight: 600;
+  background-color: rgba(148, 163, 184, 0.08);
+}
+
+.study-prose .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.4rem 0;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

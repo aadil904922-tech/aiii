@@ -1,0 +1,6 @@
+{
+  "name": "Lulla AI",
+  "description": "Free multimodal AI study companion for step-by-step question solving, photo analysis, and automated PDF solution sheet generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
